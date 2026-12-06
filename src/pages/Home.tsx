@@ -44,20 +44,27 @@ const AnimatedNumber: React.FC<{ target: number; prefix?: string; suffix?: strin
 const TESTIMONIALS = [
   {
     id: 1,
+    name: "Winking Poon",
+    title: "Hong Kong Men's Volleyball National Head Coach\nFormer Hong Kong Men's Volleyball Player",
+    photo: "/Winking.jpeg",
+    review: "Alan is an experienced and reliable sports specialist with sound professional knowledge and a deep passion for sports. We appreciate his past role as S&C Consultant for the Hong Kong Men’s Volleyball Representative Team."
+  },
+  {
+    id: 2,
     name: "Dean Ellenwood",
     title: "Former Canadian National Track Athlete\nWorld Youth Championships Bronze Medallist\n2:40 Marathoner",
     photo: "/Dean.webp",
     review: "Alan is an exceptionally consistent, professional, and inspiring person to work with. He approaches every project with genuine care, curiosity, and a strong commitment to excellence. Alan brings out the best in those around him by creating supportive environments and implementing effective systems that help everyone around him succeed. His dedication to continuous learning and helping others reach their full potential make him an outstanding personal trainer and colleague."
   },
   {
-    id: 2,
+    id: 3,
     name: "Victor Pao",
     title: "Musculoskeletal Physiotherapist\nRecreational Brazilian Jiu-Jitsu Athlete",
     photo: "/Victor.jpeg",
     review: "I have had the pleasure of studying alongside Alan in the Doctor of Physiotherapy program, and he has consistently impressed me with both his knowledge and his commitment to continuous learning. Studying with him has been a genuinely positive experience. He often takes the initiative to organise study groups, creating a supportive environment where everyone can learn, share ideas, and grow together.\n\nAlan is also someone I trust deeply as a teammate. During group projects, he always completes his own responsibilities to a high standard while generously offering his time and support to others. He brings thoughtful perspectives that encourage the team to think more broadly and consider different approaches to clinical reasoning and problem-solving.\n\nAbove all, Alan is a reliable, professional, and caring person. I have no doubt that he will provide every client with thoughtful guidance, evidence-based practice, and the same dedication that he has consistently shown throughout our time studying together."
   },
   {
-    id: 3,
+    id: 4,
     name: "Gavin Yeung",
     title: "Doctor of Physiotherapy Candidate\nRecreational Tennis Player",
     photo: "/Gavin.jpeg",
@@ -85,17 +92,18 @@ export const Home: React.FC = () => {
           </h1>
           <p className="hero-subheadline">
             <span className="desktop-text">
-              Evidence-informed <span className="text-gold">Personal Training</span> at <span className="text-gold">Fitness First Titanium Barangaroo</span>.<br />
-              Optimising health and performance for busy professionals.
+              <span style={{ whiteSpace: 'nowrap' }}>World-Class <span style={{ color: '#94a3b8' }}>(literally!)</span> <span className="text-gold">Personal Training</span> at <span className="text-gold">Fitness First Titanium Barangaroo</span></span><br />
+              or at <span className="text-gold">Your Own Gym</span>.<br />
+              Optimising health and fitness for <span className="text-gold">high-performing</span> professionals.
             </span>
             <span className="mobile-text hero-subtitle-1" style={{ display: 'none' }}>
-              <span style={{ color: '#cbd5e1' }}>Evidence-informed</span> <span className="text-gold">Personal Training</span> <span style={{ color: '#cbd5e1' }}>at</span> <span className="text-gold">Fitness First Titanium Barangaroo</span>.
+              <span style={{ color: '#cbd5e1' }}>World-Class</span> <span style={{ color: '#94a3b8' }}>(literally!)</span> <span className="text-gold">Personal Training</span> <span style={{ color: '#cbd5e1' }}>at</span> <span className="text-gold">Fitness First Titanium Barangaroo</span> <span style={{ color: '#cbd5e1' }}>or at</span> <span className="text-gold">Your Own Gym</span>.
             </span>
           </p>
-          
+
           <div className="hero-button-group">
-            <a 
-              className="hero-cta-button" 
+            <a
+              className="hero-cta-button"
               tabIndex={-1}
               href="https://calendar.app.google/ntmZjrDmT3ZZ2b549"
               target="_blank"
@@ -106,8 +114,8 @@ export const Home: React.FC = () => {
               <span className="desktop-text">BOOK A CONSULTATION</span>
               <span className="mobile-text" style={{ display: 'none' }}>BOOK A CONSULT</span>
             </a>
-            <button 
-              className="hero-cta-button ghost" 
+            <button
+              className="hero-cta-button ghost"
               tabIndex={-1}
               onClick={(e) => {
                 e.stopPropagation();
@@ -130,12 +138,12 @@ export const Home: React.FC = () => {
             {/* Left Column: Text */}
             <div className="intro-text-container">
               <h1 className="intro-h1">ALAN WONG <span className="intro-h3-inline">MSc, BEd, CSCS, USAW, CPT</span></h1>
-              
+
               <div className="mobile-only-images">
                 <img src="/Picture2.jpg?v=173" alt="Alan Wong Coaching" className="intro-photo-img" />
                 <img src="/2.jpeg" alt="Alan Wong Training" className="intro-photo-img img-bottom-focus" />
               </div>
-              
+
               <h2 className="intro-subtitle">Clinical <span className="text-red">Reasoning</span> meets Human <span className="text-red">Performance</span></h2>
               <p className="intro-p">
                 Alan Wong brings together an uncommon combination of expertise in personal health, sport performance, and physiotherapy training. Formerly a <strong>Senior Lecturer in Sport Performance</strong> in Hong Kong, Alan moved to Australia in 2025 to commence his <strong>Doctor of Physiotherapy</strong> studies at the University of Sydney. With over 15 years of experience across health, fitness, and higher education, Alan continues to coach as a <strong>Personal Trainer</strong> at <strong>Fitness First Titanium Barangaroo</strong> alongside his DPT study, helping people build healthier and stronger lives.
@@ -143,10 +151,10 @@ export const Home: React.FC = () => {
               <p className="intro-p desktop-text">
                 Alan’s extensive experience has allowed him to coach a wide range of populations, including <strong>executives</strong>, young <strong>professionals</strong>, <strong>athletes</strong>, and referred <strong>patients</strong>. Whether you are a busy professional wanting to rebuild routine, an athlete seeking better performance, or someone who wants to train safely with long-term health in mind, Alan provides structured, effective, and tailored coaching to achieve your goals.
               </p>
-              
+
               <div className="bios-button-group" style={{ marginTop: '1.5rem', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-                <a 
-                  className="hero-cta-button" 
+                <a
+                  className="hero-cta-button"
                   href="https://calendar.app.google/ntmZjrDmT3ZZ2b549"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -154,8 +162,8 @@ export const Home: React.FC = () => {
                 >
                   BOOK A CONSULTATION
                 </a>
-                <button 
-                  className="hero-cta-button gold-solid" 
+                <button
+                  className="hero-cta-button gold-solid"
                   onClick={(e) => {
                     e.stopPropagation();
                     navigate('/bios');
@@ -166,7 +174,7 @@ export const Home: React.FC = () => {
                 </button>
               </div>
             </div>
-            
+
             {/* Right Column: 2x2 Photo Grid */}
             <div className="intro-photo-grid">
               <img src="/Picture2.jpg?v=173" alt="Alan Wong Coaching" className="intro-photo-img hide-on-mobile" />
@@ -175,7 +183,7 @@ export const Home: React.FC = () => {
               <img src="/515440915_10161817225954021_4705122261009137400_n.jpg" alt="Alan Wong Weightlifting" className="intro-photo-img offset-image" />
             </div>
           </div>
-          
+
           {/* Bottom Section: Full Width Lists */}
           <div className="intro-lists-section">
             <div className="intro-list-block">
@@ -212,7 +220,7 @@ export const Home: React.FC = () => {
             Alan specialises in <strong className="text-gold">strength and conditioning</strong>, <strong className="text-gold">health-focused fitness</strong>, and <strong className="text-gold">injury prevention</strong> — tailored to your goals, lifestyles, and busy schedule.
           </p>
           <div className="specialties-grid">
-            
+
             {/* Card 1 */}
             <div className="specialty-card" onClick={() => window.open('https://calendar.app.google/ntmZjrDmT3ZZ2b549', '_blank', 'noopener,noreferrer')}>
               <div className="specialty-bg bg-strength"></div>
@@ -273,11 +281,11 @@ export const Home: React.FC = () => {
             <div className="impact-image-container">
               <img src="/OC advisor.jpeg" alt="Alan Wong Olympic Rings" className="impact-image" />
             </div>
-            
+
             {/* Right Column: Title & Stats */}
             <div className="impact-content">
               <h2 className="section-title impact-title">EXPERIENCE THAT INFORMS EVERY SESSION</h2>
-              
+
               <div className="impact-stats-grid">
                 <div className="impact-stat-item">
                   <AnimatedNumber target={17} />
@@ -305,122 +313,126 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-        {/* Phase 4.5: Coaching Packages */}
-        <section id="pricing" className="narrative-pricing">
-          <div className="container" style={{ maxWidth: '1100px' }}>
-            <h2 className="section-title specialties-heading">COACHING PACKAGES</h2>
-            <p className="specialties-subtitle">
-              All packages include the <strong className="text-gold">same coaching quality</strong>. You do not pay more to receive better service — you simply <strong className="text-gold">pay less</strong> when you <strong className="text-gold">commit to more</strong>.
-            </p>
-          </div>
-          
-          {/* New Unified Coaching Packages Section */}
-          <div className="unified-pricing-section">
-            <div className="unified-pricing-bg"></div>
-            
-            <div className="unified-pricing-container">
-              
-              {/* Left Column: Common Features */}
-              <div className="unified-features-panel">
-                <ul className="unified-feature-list">
-                  <li>
-                    <div className="unified-icon-wrapper"><Clock size={24} /></div>
-                    <div className="unified-feature-text">
-                      <strong>45-minute Personal Training Sessions</strong>
-                      <p>1-to-1 expert coaching sessions tailored to you</p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="unified-icon-wrapper"><ClipboardList size={24} /></div>
-                    <div className="unified-feature-text">
-                      <strong>Personalized Exercise Prescription</strong>
-                      <p>Evidence-informed exercise to optimise your progress</p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="unified-icon-wrapper"><TrendingUp size={24} /></div>
-                    <div className="unified-feature-text">
-                      <strong>Periodised Programming & Planning</strong>
-                      <p>Progressive training plan for peak performance</p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="unified-icon-wrapper"><Handshake size={24} /></div>
-                    <div className="unified-feature-text">
-                      <strong>Ongoing Coach Support</strong>
-                      <p>Guidance, feedback, and accountability every step</p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="unified-icon-wrapper"><LineChart size={24} /></div>
-                    <div className="unified-feature-text">
-                      <strong>Assessments & Reports</strong>
-                      <p>Track progress with assessments and insights</p>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+      {/* Phase 4.5: Coaching Packages */}
+      <section id="pricing" className="narrative-pricing">
+        <div className="container" style={{ maxWidth: '1100px' }}>
+          <h2 className="section-title specialties-heading">COACHING PACKAGES</h2>
+          <p className="specialties-subtitle">
+            All packages include the <strong className="text-gold">same coaching quality</strong>. You do not pay more to receive better service — you simply <strong className="text-gold">pay less</strong> when you <strong className="text-gold">commit to more</strong>.
+          </p>
+        </div>
 
-              {/* Right Column: Pricing Pillars */}
-              <div className="unified-pillars-panel">
-                <div className="unified-pillar">
-                  <div className="pillar-header">START</div>
-                  <div className="pillar-content">
-                    <div className="pillar-price">$150<span> / session</span></div>
-                    <div className="pillar-desc">1x session / week</div>
-                  </div>
-                </div>
+        {/* New Unified Coaching Packages Section */}
+        <div className="unified-pricing-section">
+          <div className="unified-pricing-bg"></div>
 
-                <div className="unified-pillar popular">
-                  <div className="pillar-badge">MOST POPULAR</div>
-                  <div className="pillar-header">BUILD</div>
-                  <div className="pillar-content">
-                    <div className="pillar-price">$130<span> / each</span></div>
-                    <div className="pillar-desc">2x sessions / week</div>
-                  </div>
-                </div>
+          <div className="unified-pricing-container">
 
-                <div className="unified-pillar">
-                  <div className="pillar-header">PERFORM</div>
-                  <div className="pillar-content">
-                    <div className="pillar-price">$110<span> / each</span></div>
-                    <div className="pillar-desc">3x sessions / week</div>
+            {/* Left Column: Common Features */}
+            <div className="unified-features-panel">
+              <ul className="unified-feature-list">
+                <li>
+                  <div className="unified-icon-wrapper"><Clock size={24} /></div>
+                  <div className="unified-feature-text">
+                    <strong>60-minute Personal Training Sessions</strong>
+                    <p>1-to-1 expert coaching sessions tailored to you</p>
                   </div>
+                </li>
+                <li>
+                  <div className="unified-icon-wrapper"><ClipboardList size={24} /></div>
+                  <div className="unified-feature-text">
+                    <strong>Personalized Exercise Prescription</strong>
+                    <p>Evidence-informed exercise to optimise your progress</p>
+                  </div>
+                </li>
+                <li>
+                  <div className="unified-icon-wrapper"><TrendingUp size={24} /></div>
+                  <div className="unified-feature-text">
+                    <strong>Periodised Programming & Planning</strong>
+                    <p>Progressive training plan for peak performance</p>
+                  </div>
+                </li>
+                <li>
+                  <div className="unified-icon-wrapper"><Handshake size={24} /></div>
+                  <div className="unified-feature-text">
+                    <strong>Ongoing Coach Support</strong>
+                    <p>Guidance, feedback, and accountability every step</p>
+                  </div>
+                </li>
+                <li>
+                  <div className="unified-icon-wrapper"><LineChart size={24} /></div>
+                  <div className="unified-feature-text">
+                    <strong>Assessments & Reports</strong>
+                    <p>Track progress with assessments and insights</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            {/* Right Column: Pricing Pillars */}
+            <div className="unified-pillars-panel">
+              <div className="unified-pillar">
+                <div className="pillar-header">START</div>
+                <div className="pillar-content">
+                  <div className="pillar-price">$170<span> / session</span></div>
+                  <div className="pillar-desc">1x session / week</div>
                 </div>
               </div>
-              
+
+              <div className="unified-pillar popular">
+                <div className="pillar-badge">MOST POPULAR</div>
+                <div className="pillar-header">BUILD</div>
+                <div className="pillar-content">
+                  <div className="pillar-price">$150<span> / each</span></div>
+                  <div className="pillar-desc">2x sessions / week</div>
+                </div>
+              </div>
+
+              <div className="unified-pillar">
+                <div className="pillar-header">PERFORM</div>
+                <div className="pillar-content">
+                  <div className="pillar-price">$130<span> / each</span></div>
+                  <div className="pillar-desc">3x sessions / week</div>
+                </div>
+              </div>
             </div>
 
-            {/* Flexibility Notice */}
-            <div style={{ textAlign: 'center', marginTop: '3.5rem', marginBottom: '2rem', padding: '0 2rem' }}>
-              <h3 style={{ color: '#D4AF37', letterSpacing: '2px', fontSize: '1.2rem', marginBottom: '0.8rem' }}>COMPLETE FLEXIBILITY</h3>
-              <p style={{ color: '#cbd5e1', fontSize: '0.95rem', maxWidth: '600px', margin: '0 auto', lineHeight: '1.6' }}>
-                Pay only for the sessions you complete each week—<br />
-                <strong style={{ color: '#D4AF37' }}>No lock-in contracts, upfront packages, or make-up sessions required.</strong>
-              </p>
-            </div>
-
-            {/* Bottom Button */}
-            <div className="unified-cta-container">
-              <a className="unified-cta-btn" href="https://calendar.app.google/ntmZjrDmT3ZZ2b549" target="_blank" rel="noopener noreferrer">
-                BOOK INITIAL CONSULTATION FOR FREE
-              </a>
-            </div>
-            
           </div>
 
-          <div className="container" style={{ maxWidth: '1100px' }}>
-            <p className="specialties-subtitle" style={{ marginTop: '2.5rem', textAlign: 'center', maxWidth: '800px', marginLeft: 'auto', marginRight: 'auto' }}>
-              All in-person coaching is conducted exclusively at <strong className="text-gold">Fitness First Titanium Barangaroo</strong>.
+          {/* Flexibility Notice */}
+          <div style={{ textAlign: 'center', marginTop: '3.5rem', marginBottom: '2rem', padding: '0 2rem' }}>
+            <h3 style={{ color: '#D4AF37', letterSpacing: '2px', fontSize: '1.2rem', marginBottom: '0.8rem' }}>COMPLETE FLEXIBILITY</h3>
+            <p style={{ color: '#cbd5e1', fontSize: '0.95rem', maxWidth: '600px', margin: '0 auto', lineHeight: '1.6' }}>
+              Pay only for the sessions you complete each week—<br />
+              <strong style={{ color: '#D4AF37' }}>No lock-in contracts, upfront packages, or make-up sessions required.</strong>
             </p>
           </div>
-        </section>
+
+          {/* Bottom Button */}
+          <div className="unified-cta-container">
+            <a className="unified-cta-btn" href="https://calendar.app.google/ntmZjrDmT3ZZ2b549" target="_blank" rel="noopener noreferrer">
+              BOOK INITIAL CONSULTATION FOR FREE
+            </a>
+          </div>
+
+        </div>
+
+        <div className="container" style={{ maxWidth: '1100px' }}>
+          <blockquote className="pricing-quote">
+            <span className="pricing-quote-line">The right program matters.</span>
+            <span className="pricing-quote-line">
+              So does <strong>where</strong> you train and <strong>who</strong> you train with.
+            </span>
+            <span className="pricing-quote-line pricing-quote-closing">I bring both to you.</span>
+          </blockquote>
+        </div>
+      </section>
 
       {/* Phase 5: Testimonials */}
       <section className="narrative-testimonials">
         <div className="container" style={{ maxWidth: '100%', padding: '0 2rem' }}>
           <h2 className="section-title specialties-heading" style={{ marginBottom: '3rem', color: '#D4AF37' }}>TRUSTED BY ATHLETES, PARTNERS, AND PROFESSIONALS</h2>
-          
+
           <div className="testimonials-slider-container">
             <div className="testimonials-track">
               {TESTIMONIALS.map((t) => (
