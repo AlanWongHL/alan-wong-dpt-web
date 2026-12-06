@@ -16,7 +16,7 @@ export const Bios: React.FC = () => {
         </header>
 
         {/* Intro Section */}
-        <section className="bios-section">
+        <section className="bios-section bios-theme-intro">
           <div className="bios-text">
             <h2 className="bios-h2">Clinical Reasoning meets Human Performance</h2>
             <p><strong style={{ color: '#0B132B' }}>Alan Wong</strong> is a <strong>strength and conditioning coach</strong>, <strong>educator</strong>, <strong>sport performance professional</strong>, and <strong>Doctor of Physiotherapy student</strong> based in Sydney, Australia. His work brings together more than 15 years of experience across health and fitness, university teaching, sport performance, clinical exercise, coach education, and large-scale public health-related sport projects.</p>
@@ -34,7 +34,7 @@ export const Bios: React.FC = () => {
         </section>
 
         {/* Coaching & Performance */}
-        <section className="bios-section reverse">
+        <section className="bios-section reverse bios-theme-coaching">
           <div className="bios-text">
             <h2 className="bios-h2">Coaching & Performance</h2>
             <p>Alan’s coaching philosophy can be summarised into <strong>3S – Strong, Sharp, and Steady</strong>. His experience spans personal training, strength and conditioning, Olympic weightlifting, sport performance, and clinical exercise environments.</p>
@@ -52,7 +52,7 @@ export const Bios: React.FC = () => {
         </section>
 
         {/* Teaching & Education */}
-        <section className="bios-section">
+        <section className="bios-section bios-theme-teaching">
           <div className="bios-text">
             <h2 className="bios-h2">Teaching & Education</h2>
             <p>Alan has a strong background in higher education and curriculum development. Before moving to Australia, he served as Lecturer and later <strong>Senior Lecturer in Sport Management and Sport Performance</strong> at Hong Kong Metropolitan University.</p>
@@ -70,7 +70,7 @@ export const Bios: React.FC = () => {
         </section>
 
         {/* Advisory & Industry Leadership */}
-        <section className="bios-section reverse">
+        <section className="bios-section reverse bios-theme-advisory">
           <div className="bios-text">
             <h2 className="bios-h2">Advisory & Industry Leadership</h2>
             <p>Alan has contributed to sport development, coach education, and organisational advisory work across Hong Kong’s sport sector. His advisory and leadership experience includes roles with:</p>
@@ -96,7 +96,7 @@ export const Bios: React.FC = () => {
         </section>
 
         {/* Research, Projects & Publications */}
-        <section className="bios-section">
+        <section className="bios-section bios-theme-research">
           <div className="bios-text">
             <h2 className="bios-h2">Research, Projects & Publications</h2>
             <p>Alan has contributed to research, consultancy, and large-scale applied projects across health, sport, and education. He currently serves as <strong>Course Developer</strong> with Hong Kong Metropolitan University and leads the sports section of a six-year <strong>HK$405 million funded initiative</strong> designed to enhance sports education opportunities for underprivileged primary school children. He coordinates strategic partnerships with stakeholders including SF&OC, EDB, NSAs, NGOs, schools, and coaching professionals.</p>
@@ -123,7 +123,7 @@ export const Bios: React.FC = () => {
         </section>
 
         {/* Physiotherapy Training */}
-        <section className="bios-section reverse">
+        <section className="bios-section reverse bios-theme-physio">
           <div className="bios-text">
             <h2 className="bios-h2">Physiotherapy Training</h2>
             <p>Alan is currently completing the <strong>Doctor of Physiotherapy</strong> programme at the <strong>University of Sydney</strong>. This training has deepened his understanding of clinical reasoning, rehabilitation, movement assessment, health systems, and patient-centred care.</p>

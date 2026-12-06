@@ -1,5 +1,11 @@
 .bios-page {
-  background-color: #FFFFFF;
+  /* Warm ivory base with soft gold glows, matching the home page */
+  background-color: #F6F1E7;
+  background-image:
+    radial-gradient(circle at 92% 8%, rgba(212, 175, 55, 0.10) 0%, transparent 38%),
+    radial-gradient(circle at 6% 55%, rgba(212, 175, 55, 0.07) 0%, transparent 35%),
+    linear-gradient(180deg, #FAF6EE 0%, #F6F1E7 100%);
+  overflow-x: clip;
   color: #333333;
   line-height: 1.6;
   font-family: 'Inter', -apple-system, sans-serif;
@@ -11,13 +17,20 @@
   padding: 2rem 5% 4rem;
 }
 
+/* Full-width navy banner header */
 .bios-header {
   text-align: center;
-  margin-bottom: 5rem;
+  margin: -2rem 0 0 0;
+  padding: 3.5rem 1rem 3rem 1rem;
+  background: linear-gradient(135deg, #0B132B 0%, #162038 100%);
+  box-shadow: 0 0 0 100vmax #0B132B;
+  clip-path: inset(0 -100vmax);
+  border-bottom: 3px solid #D4AF37;
+  position: relative;
 }
 
 .bios-h1 {
-  color: #0B132B;
+  color: #FFFFFF;
   font-size: 3rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -25,10 +38,11 @@
 }
 
 .bios-h3 {
-  color: #E63946;
+  color: #D4AF37;
   font-size: 1.5rem;
   font-weight: 700;
-  margin: 0 0 1rem 0;
+  letter-spacing: 0.08em;
+  margin: 0;
 }
 
 .bios-subtitle {
@@ -39,15 +53,76 @@
 }
 
 .bios-section {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
   align-items: center;
-  margin-bottom: 6rem;
+  padding: 4.5rem 0;
+  margin-bottom: 0;
 }
 
-.bios-section:last-child {
-  margin-bottom: 0;
+/* Themed full-width photo bands, one per section */
+.bios-section::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  margin-left: -50vw;
+  background-color: #0B132B;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top: 1px solid rgba(212, 175, 55, 0.55);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.55);
+}
+
+.bios-theme-intro::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.86), rgba(11, 19, 43, 0.9)), url('/health_hero_1779453935827.png');
+  background-position: center 40%;
+}
+.bios-theme-coaching::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.8), rgba(11, 19, 43, 0.88)), url('/scs_banner_dt.webp');
+  background-position: center 60%;
+}
+.bios-theme-teaching::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.82), rgba(11, 19, 43, 0.9)), url('/31.jpg');
+  background-position: center 18%;
+}
+.bios-theme-advisory::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.82), rgba(11, 19, 43, 0.9)), url('/OC advisor.jpeg');
+  background-position: center 62%;
+}
+.bios-theme-research::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.84), rgba(11, 19, 43, 0.9)), url('/64.jpg');
+  background-position: center 45%;
+}
+.bios-theme-physio::before {
+  background-image: linear-gradient(rgba(11, 19, 43, 0.82), rgba(11, 19, 43, 0.9)), url('/81.jpg');
+  background-position: center 8%;
+}
+
+/* Light text on the dark themed bands */
+.bios-section .bios-h2 {
+  color: #FFFFFF;
+}
+.bios-section .bios-text p,
+.bios-section .bios-text ul {
+  color: #E2E8F0;
+}
+.bios-section .bios-text strong {
+  color: #D4AF37;
+}
+.bios-section .bios-text a {
+  color: #D4AF37;
+  font-weight: 700;
+}
+.bios-section .bios-text strong[style] {
+  color: #FFFFFF !important;
 }
 
 .bios-section.reverse .bios-text {
@@ -64,6 +139,16 @@
   font-weight: 800;
   margin-bottom: 1.5rem;
   margin-top: 0;
+}
+
+/* Short gold accent under each section heading */
+.bios-h2::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: #D4AF37;
+  margin-top: 0.75rem;
 }
 
 .bios-text p {
@@ -117,7 +202,7 @@
   object-fit: cover;
   object-position: top center;
   border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 30px rgba(11, 19, 43, 0.18), 0 0 0 1px rgba(212, 175, 55, 0.35);
   display: block;
 }
 
@@ -142,15 +227,17 @@
 .bios-cta-section {
   text-align: center;
   padding: 4rem 2rem;
-  background-color: #f8fafc;
+  background: linear-gradient(135deg, #0B132B 0%, #162038 100%);
+  border: 1px solid rgba(212, 175, 55, 0.6);
   border-radius: 12px;
   margin-top: 4rem;
+  box-shadow: 0 14px 34px rgba(11, 19, 43, 0.25);
 }
 
 .bios-cta-text {
   font-size: 1.4rem;
   font-weight: 500;
-  color: #111827;
+  color: #FFFFFF;
   line-height: 1.6;
   margin-bottom: 2.5rem;
   max-width: 800px;
@@ -193,7 +280,7 @@
   justify-content: center;
   padding: 1rem 2rem;
   background-color: transparent;
-  color: #0B132B;
+  color: #FFFFFF;
   border: 2px solid #D4AF37;
   text-decoration: none;
   font-weight: 700;
@@ -217,7 +304,12 @@
   .bios-section {
     grid-template-columns: 1fr;
     gap: 2rem;
-    margin-bottom: 4rem;
+    padding: 3rem 0;
+  }
+
+  .bios-header {
+    margin-top: -3rem;
+    padding: 2.5rem 1rem 2rem 1rem;
   }
   
   .bios-section.reverse .bios-text {
@@ -248,7 +340,7 @@
   gap: 3rem;
   margin-top: 3rem;
   padding-top: 3rem;
-  border-top: 1px solid #E2E8F0;
+  border-top: 1px solid rgba(212, 175, 55, 0.5);
   margin-bottom: 2rem;
 }
 
