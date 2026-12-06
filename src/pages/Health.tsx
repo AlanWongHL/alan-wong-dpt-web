@@ -1,11 +1,8 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { CallToAction } from '../components';
 import './Health.css';
 
 export const Health: React.FC = () => {
-  const navigate = useNavigate();
-
   // Scroll to top on mount
   useEffect(() => {
     window.scrollTo(0, 0);

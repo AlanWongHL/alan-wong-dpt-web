@@ -1,4 +1,4 @@
-﻿/* Home.css completely overhauled for narrative flow */
+/* Home.css completely overhauled for narrative flow */
 
 .home-narrative {
   display: flex;
@@ -290,7 +290,7 @@
 }
 
 .intro-ul li::before {
-  content: 'â€”';
+  content: '\2014';
   position: absolute;
   left: 0;
   color: #E63946;

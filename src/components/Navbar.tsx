@@ -3,16 +3,6 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import './Navbar.css';
 
-const LogoMark = () => (
-  <svg width="44" height="44" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
-    <path d="M25 40 L35 75 L50 55 L65 75 L75 40" stroke="#0B132B" strokeWidth="8" strokeLinecap="square" strokeLinejoin="miter" fill="none" />
-    <rect x="18" y="26" width="64" height="6" fill="#E63946" />
-    <rect x="18" y="16" width="8" height="26" fill="#E63946" />
-    <rect x="74" y="16" width="8" height="26" fill="#E63946" />
-  </svg>
-);
-
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -46,13 +36,6 @@ export const Navbar: React.FC = () => {
       }, 100);
     }
   };
-
-  const navLinks = [
-    { name: 'Health', path: '/health' },
-    { name: 'Sport Performance', path: '/sport-performance' },
-    { name: 'Fitness', path: '/fitness' },
-    { name: 'Olympic Weightlifting', path: '/olympic-weightlifting' }
-  ];
 
   return (
     <header className="navbar">
