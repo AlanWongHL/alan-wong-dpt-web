@@ -92,12 +92,12 @@ export const Home: React.FC = () => {
           </h1>
           <p className="hero-subheadline">
             <span className="desktop-text">
-              <span style={{ whiteSpace: 'nowrap' }}>World-Class <span style={{ color: '#94a3b8' }}>(literally!)</span> <span className="text-gold">Personal Training</span> at <span className="text-gold">Fitness First Titanium Barangaroo</span></span><br />
+              <span style={{ whiteSpace: 'nowrap' }}>World-Class <span className="text-gold">Personal Training</span> at <span className="text-gold">Fitness First Titanium Barangaroo</span></span><br />
               or at <span className="text-gold">Your Own Gym</span>.<br />
               Optimising health and fitness for <span className="text-gold">high-performing</span> professionals.
             </span>
             <span className="mobile-text hero-subtitle-1" style={{ display: 'none' }}>
-              <span style={{ color: '#cbd5e1' }}>World-Class</span> <span style={{ color: '#94a3b8' }}>(literally!)</span> <span className="text-gold">Personal Training</span> <span style={{ color: '#cbd5e1' }}>at</span> <span className="text-gold">Fitness First Titanium Barangaroo</span> <span style={{ color: '#cbd5e1' }}>or at</span> <span className="text-gold">Your Own Gym</span>.
+              <span style={{ color: '#cbd5e1' }}>World-Class</span> <span className="text-gold">Personal Training</span> <span style={{ color: '#cbd5e1' }}>at</span> <span className="text-gold">Fitness First Titanium Barangaroo</span> <span style={{ color: '#cbd5e1' }}>or at</span> <span className="text-gold">Your Own Gym</span>.
             </span>
           </p>
 
